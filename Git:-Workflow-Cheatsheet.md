@@ -77,9 +77,9 @@
         </tr>
         <tr>
             <td align="right">Create</td>
-            <td align="center"><kbd>git checkout develop</kbd><br><kbd>git pull</kbd><br><kbd>git checkout -b feature/xxx-#</kbd></td>
-            <td align="center"><kbd>git checkout develop</kbd><br><kbd>git pull</kbd><br><kbd>git checkout -b bugfix/xxx-#</kbd></td>
-            <td align="center"><kbd>git checkout develop</kbd><br><kbd>git pull</kbd><br><kbd>git checkout -b release/#</kbd></td>
-            <td align="center"><kbd>git checkout master</kbd><br><kbd>git pull</kbd><br><kbd>git checkout -b hotfix/#</kbd></td>
+            <td align="center"><kbd>git checkout -b feature/xxx-# develop</kbd></td>
+            <td align="center"><kbd>git checkout -b bugfix/xxx-# develop</kbd></td>
+            <td align="center"><kbd>git checkout -b release/# develop</kbd></td>
+            <td align="center"><kbd>git checkout -b hotfix/# master</kbd></td>
     </tbody>
 </table>
