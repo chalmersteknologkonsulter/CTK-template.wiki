@@ -8,7 +8,7 @@
 		* [Roles](#roles)
 		* [Filters](#filters)
 * [Managing issues](#managing-tasks)
-	* [Issue Number](#issue-number)
+	* [Issue number](#issue-number)
 	* [Branching](#branching)
 	* [Keywords](#keywords)
 ***
