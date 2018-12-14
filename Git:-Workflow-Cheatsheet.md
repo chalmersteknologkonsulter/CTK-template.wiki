@@ -55,3 +55,31 @@
         </tr>
     </tbody>
 </table>
+
+***  
+
+## Common operations
+
+<table>
+    <thead>
+        <tr>
+            <th></th>
+            <th colspan=4 align="center">Branches</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><b>Conventions</b></td>
+            <td align="center"><i>Feature/</i></td>
+            <td align="center"><i>Bugfix/</i></td>
+            <td align="center"><i>Release/</i></td>
+            <td align="center"><i>Hotfix/</i></td>
+        </tr>
+        <tr>
+            <td align="right">Create</td>
+            <td align="center"><kbd>git checkout develop</kbd><br><kbd>git pull</kbd><br><kbd>git checkout -b feature/xxx-#</kbd></td>
+            <td align="center"><kbd>git checkout develop</kbd><br><kbd>git pull</kbd><br><kbd>git checkout -b bugfix/xxx-#</kbd></td>
+            <td align="center"><kbd>git checkout develop</kbd><br><kbd>git pull</kbd><br><kbd>git checkout -b release/#</kbd></td>
+            <td align="center"><kbd>git checkout master</kbd><br><kbd>git pull</kbd><br><kbd>git checkout -b hotfix/#</kbd></td>
+    </tbody>
+</table>
