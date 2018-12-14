@@ -1,4 +1,4 @@
-# Structure
+# MIS Guidelines
 The general structure of project management using Github’s tools revolves around several interconnected functionalities, each building on top of and extending each one’s functionalities. The work practices for MIS repository consists of several Github features and core principles to make the collaboration on the project as efficient as possible.
 
 ### Projects
