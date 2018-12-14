@@ -10,7 +10,7 @@
 	* [Production](#production)
 		* [Release](#release)
 		* [Hotfix](#hotfix)
-
+***
 # Introduction
 The braching model for MIS repository is heavily inspired by the Gitflow model with some additions to branching model and substitution of integration practices with Github's Pull Requests as a quality control and feature review measure. 
 
@@ -30,7 +30,7 @@ This is the main branch where the source code of HEAD always reflects a producti
 <kbd>origin/develop</kbd>
 
 This is the main branch where the source code of HEAD always reflects a state with the latest delivered development changes for the next release. Some would call this the “integration branch”. For the purposes of integration control, this branch is set as the default branch of the repository.
-
+***
 # Supporting Branches
 Next, to the main branches master and develop, our development model uses a variety of branches to aid parallel development between team members, ease tracking of features, bugfixes, prepare for production releases and to assist in quickly fixing live production problems. Unlike the main branches, these branches always have a limited lifetime, since they will be removed eventually. The branches are separated into two categories: development and production branches.
 
@@ -38,7 +38,7 @@ Next, to the main branches master and develop, our development model uses a vari
 These branches are considered to be the main working branches to be used in the development environment, incorporating new features or bugfixes that need to be implemented until the next release. These branches can only be created out of and integrated into develop branch. All integrations from prepared branches are to be done by pushing the ready version to the remote (origin) repository and integrated using Pull Requests.
 ***
 ### Feature
-<kbd>origin/feature/xxxx-#</kbd>  
+<kbd>origin/feature/xxx-#</kbd>  
 
 Feature branches (or sometimes called topic branches) are used to develop new features for the upcoming or a distant future release. When starting development of a feature, the target release in which this feature will be incorporated may well be unknown at that point. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the upcoming release) or discarded (in case of a disappointing experiment).
 
@@ -50,11 +50,11 @@ Feature branches (or sometimes called topic branches) are used to develop new fe
 | Merge into   | <kbd>develop</kbd>                                                                        |
 | Naming       | `feature/xxx-#`                                                                           |
 | xxx-         | <kbd>app-</kbd><br><kbd>frontend-</kbd><br><kbd>backend-</kbd>                            |
-| #            | # in the tracker                                                                          |
+| #            | # in the [tracker](https://github.com/chalmersteknologkonsulter/MIS/issues)               |
 | Examples     | <kbd>feature/app-0</kbd><br><kbd>feature/frontend-0</kbd><br><kbd>feature/backend-0</kbd> |
 ***
 ### Bugfix  
-<kbd>origin/bugfix/xxxx-#</kbd>  
+<kbd>origin/bugfix/xxx-#</kbd>  
 
 Bugfix branches are similar to feature branches in that they are work with the develop branch. They appear when an issue is identified in the development environment and needs to be fixed before the next release.
 
@@ -66,7 +66,7 @@ Bugfix branches are similar to feature branches in that they are work with the d
 | Merge into   | <kbd>develop</kbd>                                                                     |
 | Naming       | `bugfix/xxx-#`                                                                         |
 | xxx-         | <kbd>app-</kbd><br><kbd>frontend-</kbd><br><kbd>backend-</kbd>                         |
-| #            | # in the tracker                                                                       |
+| #            | # in the [tracker](https://github.com/chalmersteknologkonsulter/MIS/issues)            |
 | Examples     | <kbd>bugfix/app-0</kbd><br><kbd>bugfix/frontend-0</kbd><br><kbd>bugfix/backend-0</kbd> |
 
 ## Production
@@ -83,13 +83,13 @@ It is exactly at the start of a release branch that the upcoming release gets as
 
 <a href="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-release.jpg" target="_blank"><img src="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-release.jpg" width="458" height="514"></a>  
 
-| Conventions  | Rules                                   |
-| -----------: |:---------------------------------------:|
-| Branch off   | <kbd>develop</kbd>                      |
-| Merge into   | <kbd>develop</kbd><br><kbd>master</kbd> |
-| Branch name  | `release/#`                             |
-| #            | # in the tracker                        |
-| Examples     | <kbd>release/0</kbd>                    |
+| Conventions  | Rules                                                                      |
+| -----------: |:--------------------------------------------------------------------------:|
+| Branch off   | <kbd>develop</kbd>                                                         |
+| Merge into   | <kbd>develop</kbd><br><kbd>master</kbd>                                    |
+| Branch name  | `release/#`                                                                |
+| #            | # in the [tracker](https://github.com/chalmersteknologkonsulter/MIS/issues)|
+| Examples     | <kbd>release/0</kbd>                                                       |
 ***
 ### Hotfix
 <kbd>origin/hotfix/#</kbd>  
@@ -101,10 +101,10 @@ The essence is that work of team members (on the develop branch) can continue, w
 <a href="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-hotfix.jpg" target="_blank"><img src="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-hotfix.jpg" width="380" height="511"></a>  
 
 
-| Conventions  | Rules                                   |
-| -----------: |:---------------------------------------:|
-| Branch off   | <kbd>master</kbd>                       |
-| Merge into   | <kbd>develop</kbd><br><kbd>master</kbd> |
-| Branch name  | `hotfix/#`                              |
-| #            | # in the tracker                        |
-| Examples     | <kbd>hotfix/0</kbd>                     |
+| Conventions  | Rules                                                                      |
+| -----------: |:--------------------------------------------------------------------------:|
+| Branch off   | <kbd>master</kbd>                                                          |
+| Merge into   | <kbd>develop</kbd><br><kbd>master</kbd>                                    |
+| Branch name  | `hotfix/#`                                                                 |
+| #            | # in the [tracker](https://github.com/chalmersteknologkonsulter/MIS/issues)|
+| Examples     | <kbd>hotfix/0</kbd>                                                        |
