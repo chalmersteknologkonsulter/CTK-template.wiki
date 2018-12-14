@@ -1,20 +1,20 @@
 # Table of Contents
 * [Introduction](#introduction)
 * [Structure](#structure)
-	* [Issue Tracker](#issue-tracker)
+	* [Issue tracker](#issue-tracker)
 		* [Issues](#issues)
 		* [Labels](#feature-projects)
 		* [Milestones](#milestones)
 		* [Roles](#roles)
 		* [Filters](#filters)
-* [Managing Issues](#managing-issues)
+* [Managing Issues](#managing-tasks)
 	* [Issue Number](#issue-number)
 	* [Branching](#branching)
 	* [Keywords](#keywords)
 ***
 # Introduction
 
-## Issue Tracker
+## Issue tracker
 
 ***
 ### Issues
@@ -32,9 +32,9 @@
 ### Filters
 
 ***
-# Managing Issues
+# Managing tasks
 
-## Issue Number
+## Issue number
 
 ***
 ## Branching
