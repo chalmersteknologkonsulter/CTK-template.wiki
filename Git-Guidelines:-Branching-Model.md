@@ -1,5 +1,5 @@
 # MIS Flow
-The workflow for MIS repository is heavily inspired by the Gitflow model with some additions to branching model and substitution of integration practices with Github's Pull Requests as a quality control and feature review measure. 
+The braching model for MIS repository is heavily inspired by the Gitflow model with some additions to branching model and substitution of integration practices with Github's Pull Requests as a quality control and feature review measure. 
 
 <a href="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-model.jpg" target="_blank"><img src="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-model.jpg" width="497" height="604"></a>
 
