@@ -1,23 +1,23 @@
 The work practices for MIS repository consists of several Github features and core principles which aim to make the collaboration on the project as clean and efficient as possible.
 
 ***
-### Branching Model
+### [Branching Model](https://github.com/chalmersteknologkonsulter/MIS/wiki/Git:-Branching-Model)
 Essential part in keeping the work in Git tidy. Branches separate deliverables in isolated instances of the repository with workflow. All branches must follow defined conventions to keep the group work synchronised and painless.
 
 ***
-### Issue Tracker
+### [Issue Tracker](https://github.com/chalmersteknologkonsulter/MIS/wiki/Git:-Issue-Tracker)
 Acts as the project backlog. Allows to categorise deliverables with labels, assign tasks to team members, group features in progress tracking milestones with set deadlines, and more.
 
 ***
-### Projects
+### [Projects](https://github.com/chalmersteknologkonsulter/MIS/wiki/Git:-Projects)
 Kanban boards used for organising features, bugfixes, releases and other tasks.
 
 ***
-### Pull Requests 
+### [Pull Requests](https://github.com/chalmersteknologkonsulter/MIS/wiki/Git:-Pull-Requests) 
 Allows to manage integration into critical branches in an orderly fashion by defining the code review processes.
 
 ***
-### Workflow Cheatsheet
+### [Workflow Cheatsheet](https://github.com/chalmersteknologkonsulter/MIS/wiki/Git:-Workflow-Cheatsheet)
 Contains steps for the most frequently used operations in MIS repository.
 
 ***
