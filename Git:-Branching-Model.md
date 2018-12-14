@@ -24,7 +24,7 @@ The MIS repository holds two main branches with an infinite lifetime.
 ### Master
 <kbd>origin/master</kbd>
 
-This is the main branch where the source code of HEAD always reflects a production-ready state.
+This is the main branch where the source code of HEAD always reflects a production-ready state. Hence, it is often referred to as the "production" branch.
 ***
 ### Develop
 <kbd>origin/develop</kbd>
@@ -68,9 +68,9 @@ Bugfix branches are similar to feature branches in that they are work with the d
 | xxx-         | <kbd>app-</kbd><br><kbd>frontend-</kbd><br><kbd>backend-</kbd>                         |
 | #            | # in the [tracker](https://github.com/chalmersteknologkonsulter/MIS/issues)            |
 | Examples     | <kbd>bugfix/app-0</kbd><br><kbd>bugfix/frontend-0</kbd><br><kbd>bugfix/backend-0</kbd> |
-
+***
 ## Production
-These branches are considered to be release ready branches meant to bridge issue and releases between the development (develop) and production (master) branches.
+These branches are considered to be release ready branches meant to bridge issue and releases between the [development](#develop) and [production](#master) branches.
 ***
 ### Release
 <kbd>origin/release/#</kbd>  
