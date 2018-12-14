@@ -20,12 +20,12 @@ The braching model for MIS repository is heavily inspired by the Gitflow model w
 The MIS repository holds two main branches with an infinite lifetime.
 
 <a href="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-develop-master.jpg" target="_blank"><img src="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-develop-master.jpg" width="320" height="482"></a>
-
+***
 ### Master
 <kbd>origin/master</kbd>
 
 This is the main branch where the source code of HEAD always reflects a production-ready state.
-
+***
 ### Develop
 <kbd>origin/develop</kbd>
 
@@ -36,7 +36,7 @@ Next, to the main branches master and develop, our development model uses a vari
 
 ## Development
 These branches are considered to be the main working branches to be used in the development environment, incorporating new features or bugfixes that need to be implemented until the next release. These branches can only be created out of and integrated into develop branch. All integrations from prepared branches are to be done by pushing the ready version to the remote (origin) repository and integrated using Pull Requests.
-
+***
 ### Feature
 <kbd>origin/feature/xxxx-#</kbd>  
 
@@ -52,7 +52,7 @@ Feature branches (or sometimes called topic branches) are used to develop new fe
 | xxx-         | <kbd>app-</kbd><br><kbd>frontend-</kbd><br><kbd>backend-</kbd>                            |
 | #            | # in the tracker                                                                          |
 | Examples     | <kbd>feature/app-0</kbd><br><kbd>feature/frontend-0</kbd><br><kbd>feature/backend-0</kbd> |
-
+***
 ### Bugfix  
 <kbd>origin/bugfix/xxxx-#</kbd>  
 
@@ -71,7 +71,7 @@ Bugfix branches are similar to feature branches in that they are work with the d
 
 ## Production
 These branches are considered to be release ready branches meant to bridge issue and releases between the development (develop) and production (master) branches.
-
+***
 ### Release
 <kbd>origin/release/#</kbd>  
 
@@ -90,7 +90,7 @@ It is exactly at the start of a release branch that the upcoming release gets as
 | Branch name  | `release/#`                             |
 | #            | # in the tracker                        |
 | Examples     | <kbd>release/0</kbd>                    |
-
+***
 ### Hotfix
 <kbd>origin/hotfix/#</kbd>  
 
