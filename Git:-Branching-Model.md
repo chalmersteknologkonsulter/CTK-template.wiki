@@ -1,4 +1,17 @@
-# MIS Flow
+# Table of Contents
+* [Introduction](#introduction)
+* [Main Branches](#main-branches)
+	* [Master](#master)
+	* [Develop](#develop)
+* [Supporting Branches](#supporting-branches)
+	* [Development](#development)
+		* [Feature](#feature)
+		* [Bugfix](#bugfix)
+	* [Production](#production)
+		* [Release](#release)
+		* [Hotfix](#hotfix)
+
+# Introduction
 The braching model for MIS repository is heavily inspired by the Gitflow model with some additions to branching model and substitution of integration practices with Github's Pull Requests as a quality control and feature review measure. 
 
 <a href="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-model.jpg" target="_blank"><img src="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-model.jpg" width="497" height="604"></a>
@@ -21,7 +34,7 @@ This is the main branch where the source code of HEAD always reflects a state wi
 # Supporting Branches
 Next, to the main branches master and develop, our development model uses a variety of branches to aid parallel development between team members, ease tracking of features, bugfixes, prepare for production releases and to assist in quickly fixing live production problems. Unlike the main branches, these branches always have a limited lifetime, since they will be removed eventually. The branches are separated into two categories: development and production branches.
 
-## Development Branches
+## Development
 These branches are considered to be the main working branches to be used in the development environment, incorporating new features or bugfixes that need to be implemented until the next release. These branches can only be created out of and integrated into develop branch. All integrations from prepared branches are to be done by pushing the ready version to the remote (origin) repository and integrated using Pull Requests.
 
 ### Feature
@@ -56,7 +69,7 @@ Bugfix branches are similar to feature branches in that they are work with the d
 | #            | # in the tracker                                                                       |
 | Examples     | <kbd>bugfix/app-0</kbd><br><kbd>bugfix/frontend-0</kbd><br><kbd>bugfix/backend-0</kbd> |
 
-## Production Branches
+## Production
 These branches are considered to be release ready branches meant to bridge issue and releases between the development (develop) and production (master) branches.
 
 ### Release
