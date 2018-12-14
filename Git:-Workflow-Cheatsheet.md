@@ -1,17 +1,23 @@
+# Table of Contents
+* [Branch conventions](#branch-conventions)
+***
+
+## Branch conventions
+
 <table>
     <thead>
         <tr>
             <th></th>
-            <th colspan=4>Layer 2</th>
+            <th colspan=4 align="center">Branches</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td><b>Conventions</b></td>
-            <td align="center"><b>Feature</b></td>
-            <td align="center"><b>Bugfix</b></td>
-            <td align="center"><b>Release</b></td>
-            <td align="center"><b>Hotfix</b></td>
+            <td align="center"><i>Feature/</i></td>
+            <td align="center"><i>Bugfix/</i></td>
+            <td align="center"><i>Release/</i></td>
+            <td align="center"><i>Hotfix/</i></td>
         </tr>
         <tr>
             <td align="right">Branch off</td>
