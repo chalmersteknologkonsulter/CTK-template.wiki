@@ -13,8 +13,12 @@ Acts as the project backlog. Allows to categorise deliverables with labels, assi
 Allows to manage integration into critical branches in an orderly fashion by defining the code review processes.
 
 ***
-### Branching Model and Workflow
-Essential part in keeping the work in Git tidy. Branches separate deliverables in isolated instances of the repository with workflow. All branches and integration practices must follow the defined conventions to make the group-work painless.
+### Branching Model
+Essential part in keeping the work in Git tidy. Branches separate deliverables in isolated instances of the repository with workflow. All branches must follow defined conventions to keep the group work synchronised and painless.
+
+***
+### Workflow Cheatsheet
+Contains steps for the most frequently used operations in MIS repository.
 
 ***
 More information can be found in each section.
