@@ -1,4 +1,3 @@
-# MIS Guidelines
 The work practices for MIS repository consists of several Github features and core principles which aim to make the collaboration on the project as clean and efficient as possible.
 
 ***
