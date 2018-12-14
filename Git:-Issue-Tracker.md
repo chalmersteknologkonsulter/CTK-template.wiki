@@ -7,7 +7,7 @@
 		* [Milestones](#milestones)
 		* [Roles](#roles)
 		* [Filters](#filters)
-* [Managing Issues](#managing-tasks)
+* [Managing issues](#managing-tasks)
 	* [Issue Number](#issue-number)
 	* [Branching](#branching)
 	* [Keywords](#keywords)
