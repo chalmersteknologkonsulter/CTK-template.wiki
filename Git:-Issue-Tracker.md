@@ -37,7 +37,7 @@ MIS repository uses a variety of labels to categorise different types of tasks.
 | duplicate           | This issue or pull request already exists                                             |
 | feature             | New feature through creation of <kbd>feature/xxx-#</kbd>                              |
 | frontend            | Designates all <kbd>frontend-#</kbd> related tasks                                    |
-| hotfix              | Needs to be fixed as soon as possible in <kbd>master</kbd> through <kbd>hotfix/#</kbd |
+| hotfix              | Needs to be fixed as soon as possible in <kbd>master</kbd> through <kbd>hotfix/#</kbd>|
 | priority            | High priority task                                                                    |
 | release             | <kbd>release/#</kbd> preparation task                                                 |
 
