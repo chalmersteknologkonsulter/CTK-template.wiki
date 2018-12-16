@@ -12,7 +12,7 @@
 		* [Hotfix](#hotfix)
 ***
 # Introduction
-The braching model for MIS repository is heavily inspired by the Gitflow model with some additions to branching model and substitution of integration practices with Github's Pull Requests as a quality control and feature review measure. 
+The branching model for MIS repository is heavily inspired by the Gitflow model with small additions to branches and merging practices. The emphasis is put on the use of Github's Issue Tracker and Pull Requests as quality control and review measures. 
 
 <a href="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-model.jpg" target="_blank"><img src="https://github.com/chalmersteknologkonsulter/MIS/blob/develop/docs/wiki/git/img/mis-git-model.jpg" width="497" height="604"></a>
 
