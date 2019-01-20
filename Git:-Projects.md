@@ -34,11 +34,11 @@ All sub-system related projects are considered to be feature projects and should
 
 | State               | Description                                                                              |
 | ------------------: |:-----------------------------------------------------------------------------------------|
-| To do               | |
-| In progress         | |
-| Needs review        | |
-| Reviewer approved   | |
-| Done                | |
+| To do               | Tasks that need to be assigned and worked on. |
+| In progress         | Tasks that are being worked on at the moment. |
+| Needs review        | Tasks that have been worked on and need to be reviewed for merging. |
+| Reviewer approved   | Tasks that have been reviewed and are now approved for merging. |
+| Done                | Tasks that have been merged into respective branch and are completed. |
 ***
 ### Bugfixing project
 Unlike other boards, this project is used to keep track of all identified bugs in one place, allowing to prioritise issues to solve the urgent ones as soon as possible. The board uses a bug triage template which uses 4 states.
