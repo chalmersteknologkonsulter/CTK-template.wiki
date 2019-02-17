@@ -8,11 +8,10 @@
 
 # Backend
 ## Tools
-**Java Development Kit**: [Version 1.8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+**Java Development Kit**: the JDK version for the project is set to 1.8 and can be found on the Oracle's [website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-**Docker**: [running the virtual PostgreSQL database](https://www.docker.com/get-started)
+**Docker**: used for running a virtual instance of a PostgreSQL database. The tool can be [downloaded](https://www.docker.com/get-started) from the website. Windows users should keep in mind the version compatibility to pick between Docker for Desktop or Docker Toolbox.
 
-**IntelliJ IDEA**: [community or ultimate editions](https://www.jetbrains.com/idea/download/)
+**IntelliJ IDEA**: while the Spring Framework project can be compiled and developed using different tools as long as you correctly configure the Gradle or Maven dependencies, the default project in the repository was created using this IDE + Gradle. Both [community or ultimate editions](https://www.jetbrains.com/idea/download/) are available on JetBrain's website. If you are a student it is possible to get a year-long license for the Ultimate edition through this [application](https://www.jetbrains.com/student/).
 
-Both community and ultimate editions are usable for the current backend. If you are a student, it is possible to get a free, year-long license for the Ultimate edition by acquiring it here https://www.jetbrains.com/student/
 ## Guide for setup
