@@ -12,7 +12,7 @@ sudo npm install -g @angular/cli@7.3.8
 ````
 The Angular of the frontend component is set to v7.3.8
 
-### Initialize and start Frontend
+### Initialise and start the frontend
 ````
 cd frontend/
 npm install
@@ -46,7 +46,7 @@ sudo apt-get install -y docker-ce
 cd backend/db
 sudo make restart
 ````
-Creates an SQL initialisation script by combining SQL query files and starts a Docker-based PostgreSQL container of v11.2, using the script.
+Creates an SQL initialisation script by combining SQL query files and starts a Docker-based PostgreSQL container of v11.2, using the script. You can find instructions that are executed by the make command in the Makefile.
 
 ### Run backend
 ````
