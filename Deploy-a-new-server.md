@@ -14,7 +14,7 @@ The Angular of the frontend component is set to v7.3.8
 
 ### Initialize and start Frontend
 ````
-cd frontend
+cd frontend/
 npm install
 ng serve --host 0.0.0.0
 ````
@@ -36,7 +36,7 @@ Uses Gradle v4.4.1
 
 ### Run backend
 ````
-cd /backend/
+cd backend/
 gradle bootRun
 ````
 The backend component is bound to localhost:8080. It can be tested by accessing http://localhost:8080/ping which should return a JSON file with <kbd>id: #</kbd> and <kbd>content: "Pong!"</kbd>.
