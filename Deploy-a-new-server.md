@@ -26,13 +26,13 @@ The frontend component is bound to http://localhost:4200 and the default network
 sudo apt-get update && apt-get upgrade
 sudo apt-get install default-jdk
 ````
-Uses OpenJDK v11.0.2
+Uses OpenJDK v11.0.2.
 
 ### Install Gradle
 ````
 sudo apt-get install gradle
 ````
-Uses Gradle v4.4.1
+Uses Gradle v4.4.1.
 
 ### Install Docker
 ````
@@ -41,7 +41,7 @@ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubun
 sudo apt-get update
 sudo apt-get install -y docker-ce
 ````
-### Initiate database
+### Initiate and start the database
 ````
 cd backend/db
 sudo make restart
@@ -53,4 +53,4 @@ Creates an SQL initialisation script by combining SQL query files and starts a D
 cd backend/
 gradle bootRun
 ````
-The backend component is bound to localhost:8080. All resources are served on <kbd>http://localhost:8080/api/</kbd>. The API can be tested by making a http://localhost:8080/api/ping request, which should return a JSON file with <kbd>id: #</kbd> and <kbd>content: "Pong!"</kbd>.
+The backend component is bound to localhost:8080. All resources are served on http://localhost:8080/api/. The API can be tested by making a http://localhost:8080/api/ping request, which should return a JSON file with <kbd>id: #</kbd> and <kbd>content: "Pong!"</kbd>.
