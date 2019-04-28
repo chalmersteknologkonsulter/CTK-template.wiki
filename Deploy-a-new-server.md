@@ -18,7 +18,7 @@ cd frontend/
 npm install
 ng serve --host 0.0.0.0
 ````
-The frontend component is bound to localhost:4200 and the default network adapter's IP address, e.g. 192.168.1.50:4200 (the address can be found using ipconfig [Windows] or ifconfig [Mac/Linux]). The instance can be accessed through the browser.
+The frontend component is bound to http://localhost:4200 and the default network adapter's IP address, e.g. 192.168.1.50:4200 (the address can be found using ipconfig [Windows] or ifconfig [Mac/Linux]). The instance can be accessed through the browser.
 
 ## Back-end
 ### Install JDK
