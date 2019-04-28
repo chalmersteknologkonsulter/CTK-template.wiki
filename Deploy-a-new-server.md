@@ -47,4 +47,4 @@ sudo apt-get install -y docker-ce
 cd backend/
 gradle bootRun
 ````
-The backend component is bound to localhost:8080. All resources are served on <kbd>http://localhost:8080/api/</>. The API can be tested by making a http://localhost:8080/api/ping request, which should return a JSON file with <kbd>id: #</kbd> and <kbd>content: "Pong!"</kbd>.
+The backend component is bound to localhost:8080. All resources are served on <kbd>http://localhost:8080/api/</kbd>. The API can be tested by making a http://localhost:8080/api/ping request, which should return a JSON file with <kbd>id: #</kbd> and <kbd>content: "Pong!"</kbd>.
