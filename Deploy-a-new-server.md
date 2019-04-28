@@ -28,11 +28,19 @@ sudo apt-get install default-jdk
 ````
 Uses OpenJDK v11.0.2
 
-### Install gradle
+### Install Gradle
 ````
 sudo apt-get install gradle
 ````
 Uses Gradle v4.4.1
+
+### Install Docker
+````
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+sudo apt-get update
+sudo apt-get install -y docker-ce
+````
 
 ### Run backend
 ````
