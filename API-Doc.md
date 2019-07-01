@@ -1,3 +1,11 @@
+Possible API calls.
+
+### Zones
+* [/zones](#zones)
+* [/zones/all](#zonesAll)
+
+_All dates are in [ISO8601](http://en.wikipedia.org/wiki/ISO_8601) time format._
+
 ___
 
 
