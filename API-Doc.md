@@ -5,6 +5,7 @@ Possible API calls.
 * [/countries/regions](#countriesRegions)
 * [/ping](#ping)
 * [/regions](#regions)
+* [/users](#users)
 * [/zones](#zones)
 * [/zones/all](#zonesAll)
 
@@ -102,6 +103,40 @@ ___
 Returns all regions.
 
 > [{"id":1,"name":"Stockholm","country":{"id":752,"code":"se","name":"Sweden"}},...]
+
+
+___
+
+
+<a name="users"></a>
+
+## [v0/users](http://api.mis.ctk.se:8080/v0/users)
+
+Find users according to supplied parameters.
+
+> POST
+
+Required Headers
+
+	Content-Type: application/json
+
+BODY
+
+	[{"name" : "MIS VM PLAYER"}, ...]
+	
+	OR
+	
+	[{"id" : 1}, ...]
+	
+	OR
+	
+	[{"id" : 1, "name": "MIS VM PLAYER"}, ...]
+	
+### Response
+
+BODY
+
+> [{"id": 1, "name": "MIS VM PLAYER", "zonesTaken": 0, "uniqueZonesTaken": 0, "points": 0, "totalPoints": 0, "place": 0, "rank": 0, "blocktime": 0}, ...]
 
 
 ___
