@@ -3,6 +3,7 @@ Possible API calls.
 #### Public
 * [/countries](#countries)
 * [/countries/regions](#countriesRegions)
+* [/ping](#ping)
 * [/regions](#regions)
 * [/zones](#zones)
 * [/zones/all](#zonesAll)
@@ -21,7 +22,7 @@ ___
 
 <a name="countries"></a>
 
-## [v0/countries](http://api.mis.ctk.se/v0/countries)
+## [v0/countries](http://api.mis.ctk.se:8080/v0/countries)
 
 ### Request
 
@@ -39,7 +40,23 @@ ___
 
 <a name="countriesRegions"></a>
 
-## [v0/countries/regions](http://api.mis.ctk.se/v0/countries/regions)
+## [v0/countries/regions](http://api.mis.ctk.se:8080/v0/countries/regions)
+
+### Request
+
+> GET
+
+### GET Response
+
+Returns countries that have associated regions.
+
+> [{"id":752,"code":"se","name":"Sweden","regions":[{"id":3,"name":"Mälmö"},{"id":2,"name":"Göteborg"},{"id":1,"name":"Stockholm"}]},...]
+
+
+
+<a name="countriesRegions"></a>
+
+## [v0/countries/regions](http://api.mis.ctk.se:8080/v0/countries/regions)
 
 ### Request
 
@@ -54,10 +71,27 @@ Returns countries that have associated regions.
 
 ___
 
+<a name="ping"></a>
+
+## [v0/ping](http://api.mis.ctk.se:8080/v0/ping)
+
+### Request
+
+> GET
+
+### GET Response
+
+Returns a server's test response.
+
+> {"id":1,"content":"Pong!"}
+
+
+___
+
 
 <a name="regions"></a>
 
-## [v0/regions](http://api.mis.ctk.se/v0/regions)
+## [v0/regions](http://api.mis.ctk.se:8080/v0/regions)
 
 ### Request
 
@@ -75,7 +109,7 @@ ___
 
 <a name="zones"></a>
 
-## [v0/zones](http://api.mis.ctk.se/v0/zones)
+## [v0/zones](http://api.mis.ctk.se:8080/v0/zones)
 
 Query the API for any zone in the service.
 
@@ -111,7 +145,7 @@ ___
 
 <a name="zonesAll"></a>
 
-## [v0/zones/all](http://api.mis.ctk.se/v0/zones/all)
+## [v0/zones/all](http://api.mis.ctk.se:8080/v0/zones/all)
 
 Returns all the zones in the service.
 
@@ -141,7 +175,7 @@ ___
 
 <a name="regionsA"></a>
 
-## [v0/regions](http://api.mis.ctk.se/v0/regions)
+## [v0/regions](http://api.mis.ctk.se:8080/v0/regions)
 
 Create a new region.
 
