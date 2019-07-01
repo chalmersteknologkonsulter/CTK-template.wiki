@@ -1,18 +1,22 @@
 Possible API calls.
-### Authorized
-WIP
 
-### Public
+#### Public
 * [/countries](#countries)
 * [/countries/regions](#countriesRegions)
 * [/regions](#regions)
 * [/zones](#zones)
 * [/zones/all](#zonesAll)
 
+#### Authorized [WIP]
+* [/regions](#regionsA)
+
 _All dates are in [ISO8601](http://en.wikipedia.org/wiki/ISO_8601) time format._
 
 
 ___
+
+
+## Public
 
 
 <a name="countries"></a>
@@ -31,6 +35,7 @@ Returns all countries.
 
 
 ___
+
 
 <a name="countriesRegions"></a>
 
@@ -100,6 +105,7 @@ BODY
 
 > [{"latitude":57.705851,"longitude":11.957292,"id":2,"region":{"id":2,"name":"Göteborg","country":{"id":752,"code":"se","name":"Sweden"}},"totalTakeovers":0,"takeoverPoints":0,"name":"Stenpiren","pointsPerHour":0,"dateCreated":"2019-06-26T22:39:17.546+0000","polygon":[{"latitude":57.705,"longitude":12.0},{"latitude":57.705851,"longitude":11.0}]}, ...]
 
+
 ___
 
 
@@ -119,6 +125,7 @@ BODY
 
 > [{"latitude":57.705851,"longitude":11.957292,"id":2,"region":{"id":2,"name":"Göteborg","country":{"id":752,"code":"se","name":"Sweden"}},"totalTakeovers":0,"takeoverPoints":0,"name":"Stenpiren","pointsPerHour":0,"dateCreated":"2019-06-26T22:39:17.546+0000","polygon":[{"latitude":57.705,"longitude":12.0},{"latitude":57.705851,"longitude":11.0}]}, ...]
 
+
 ___
 
 
@@ -127,3 +134,54 @@ ___
 	Accept-Encoding: gzip
 
 ___
+
+
+## Authorized
+
+
+<a name="regionsA"></a>
+
+## [v0/regions](http://api.mis.ctk.se/v0/regions)
+
+Create a new region.
+
+### Request
+
+> POST
+
+Required Headers
+
+	Content-Type: application/json
+
+BODY
+
+	[{"name": "Mölndal", "country": {"id": 752} }]
+	
+### Response
+
+BODY
+
+> [{"name": "Mölndal", "country": {"id": 752, "code": null, "name": null}}, ...]
+
+
+### Request
+
+> DELETE
+
+Required Headers
+
+	Content-Type: application/json
+
+BODY
+
+	[{"id": 20}, ...]
+	
+### Response
+
+BODY
+
+> [{"id": 20, "deleted": true}, ...]
+
+
+___
+
