@@ -147,36 +147,32 @@ Create a new region.
 
 ### Request
 
-> POST
+> POST, DELETE
 
 Required Headers
 
 	Content-Type: application/json
 
-BODY
+POST BODY
 
-	[{"name": "Mölndal", "country": {"id": 752} }]
+	[{"name": "Mölndal", "country": {"id": 752} }, ...]
 	
-### Response
+DELETE BODY
+
+	[{"id": 2}, ...]
+	
+### POST Response
+
+Returns a set of confirmation responses for which regions were created.
 
 BODY
 
 > [{"name": "Mölndal", "country": {"id": 752, "code": null, "name": null}}, ...]
 
 
-### Request
+### DELETE Response
 
-> DELETE
-
-Required Headers
-
-	Content-Type: application/json
-
-BODY
-
-	[{"id": 20}, ...]
-	
-### Response
+Returns a set of objects that were requested to be deleted and if deletion was successful
 
 BODY
 
