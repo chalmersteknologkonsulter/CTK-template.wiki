@@ -1,6 +1,8 @@
 Possible API calls.
+### Authorized
+WIP
 
-### Zones
+### Public
 * [/zones](#zones)
 * [/zones/all](#zonesAll)
 
