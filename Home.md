@@ -1,1 +1,1 @@
-Welcome to the MIS wiki!
+Welcome to your wiki!
