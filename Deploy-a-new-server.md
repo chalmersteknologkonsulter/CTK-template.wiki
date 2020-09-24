@@ -18,7 +18,7 @@ cd frontend/
 npm install
 ng serve --host 0.0.0.0
 ````
-The frontend component is bound to http://localhost:4200 and the default network adapter's IP address, e.g. 192.168.1.50:4200 (the address can be found using ipconfig [Windows] or ifconfig [Mac/Linux]). The instance can be accessed through the browser.
+The frontend component is bound to http://localhost:4200 and the default network adapter's IP address, e.g. xxx.xxx.xxx.xx:4200 (the address can be found using ipconfig [Windows] or ifconfig [Mac/Linux]). The instance can be accessed through the browser.
 
 ## Back-end: Java Spring
 ### Install JDK
@@ -53,4 +53,3 @@ Creates an SQL initialisation script by combining SQL query files and starts a D
 cd backend/
 gradle bootRun
 ````
-The backend component is bound to localhost:8080. All resources are served on http://localhost:8080/api/. The API can be tested by making a http://localhost:8080/api/ping request, which should return a JSON file with <kbd>id: #</kbd> and <kbd>content: "Pong!"</kbd>.
