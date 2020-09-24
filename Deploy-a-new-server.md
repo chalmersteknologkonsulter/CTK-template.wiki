@@ -1,48 +1,38 @@
-## Front-end: Angular.js
-### Installing Node.js
+## Front-end: 
+### Installing 
 ````
-curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
-sudo apt-get install -y nodejs
+First stack
 ````
-The frontend component uses Node.js v12.0.0 and npm manager v6.9.0.
 
 ### Installing Angular
 ````
-sudo npm install -g @angular/cli@7.3.8
+Second stack
 ````
-The Angular of the frontend component is set to v7.3.8
 
 ### Initialise and start the frontend
 ````
+e.g
 cd frontend/
 npm install
 ng serve --host 0.0.0.0
 ````
 The frontend component is bound to http://localhost:4200 and the default network adapter's IP address, e.g. xxx.xxx.xxx.xx:4200 (the address can be found using ipconfig [Windows] or ifconfig [Mac/Linux]). The instance can be accessed through the browser.
 
-## Back-end: Java Spring
-### Install JDK
+## Back-end:
+### Install 
 ````
-sudo apt-get update && apt-get upgrade
-sudo apt-get install default-jdk
+First stack
 ````
-Uses OpenJDK v11.0.2.
+
 
 ### Install Gradle
 ````
-sudo apt-get install gradle
+Second stack
 ````
-Uses Gradle v4.4.1.
 
-### Install Docker
-````
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
-sudo apt-get update
-sudo apt-get install -y docker-ce
-````
 ### Initiate and start the database
 ````
+e.g
 cd backend/db
 sudo make restart
 ````
@@ -50,6 +40,7 @@ Creates an SQL initialisation script by combining SQL query files and starts a D
 
 ### Run backend
 ````
+e.g
 cd backend/
 gradle bootRun
 ````
