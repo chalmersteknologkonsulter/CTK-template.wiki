@@ -4,7 +4,7 @@
 First stack
 ````
 
-### Installing Angular
+### Installing
 ````
 Second stack
 ````
