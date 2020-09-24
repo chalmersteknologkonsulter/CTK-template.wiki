@@ -1,10 +1,12 @@
 Possible API calls.
 
 #### Public
+e.g
 * [/posts](#countries)
 
 
 #### Authorized [WIP]
+e.g
 * [/users](#regionsA)
 
 _All dates are in [ISO8601](http://en.wikipedia.org/wiki/ISO_8601) time format._
