@@ -18,13 +18,13 @@ ng serve --host 0.0.0.0
 ````
 
 ## Back-end:
-### Install 
+### Installing
 ````
 First stack
 ````
 
 
-### Install Gradle
+### Installing
 ````
 Second stack
 ````
