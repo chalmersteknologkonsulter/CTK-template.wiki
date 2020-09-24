@@ -1,12 +1,16 @@
 Possible API calls.
 
 #### Public
+
 e.g
+
 * [/posts](#countries)
 
 
 #### Authorized [WIP]
+
 e.g
+
 * [/users](#regionsA)
 
 _All dates are in [ISO8601](http://en.wikipedia.org/wiki/ISO_8601) time format._
@@ -19,6 +23,8 @@ ___
 
 > GET
 
+e.g
+
 ### GET Response
 
 Returns all posts.
@@ -30,6 +36,8 @@ ___
 
 
 > POST
+
+e.g
 
 Required Headers
 
@@ -56,6 +64,8 @@ BODY
 
 > POST, DELETE
 
+e.g
+
 Required Headers
 
 	Content-Type: application/json
@@ -78,6 +88,8 @@ BODY
 
 
 ### DELETE Response
+
+e.g
 
 Returns a set of objects that were requested to be deleted and if deletion was successful
 
