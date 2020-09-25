@@ -2,6 +2,7 @@
 * [Branch conventions](#branch-conventions)
 ***
 
+
 ## Branch conventions
 
 <table>
