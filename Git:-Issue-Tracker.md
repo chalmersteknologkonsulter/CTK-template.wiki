@@ -12,7 +12,7 @@
 	* [Keywords](#keywords)
 ***
 # Introduction
-Issue tracker acts as the main Product Backlog for an entire MIS repository. All assets be it new features, bugfixes, releases or code improvements are to be designated here as issues / tasks using Projects.
+Issue tracker acts as the main Product Backlog for an entire CTK-IT repositories. All assets be it new features, bugfixes, releases or code improvements are to be designated here as issues / tasks using Projects.
 ***
 ### Issues
 Issues represent a single deliverable within the product backlog, and can help to track ideas, enhancements, tasks, or bugs for work on GitHub.
@@ -24,7 +24,7 @@ To stay updated on the most recent comments in an issue, you can watch an issue 
 ### Labels
 Labels on GitHub help you organize and prioritize your work. You can apply labels to issues and pull requests to signify priority, category, or any other information you find useful.
 
-<a href="https://help.github.com/assets/images/help/issues/labels-landing-page.png" target="_blank"><img src="https://help.github.com/assets/images/help/issues/labels-landing-page.png" width="600" height="270"></a>
+You can read more about how you can organize your Labels 
 
 CTK-IT repositories use a variety of labels to categorize different types of tasks.
 
