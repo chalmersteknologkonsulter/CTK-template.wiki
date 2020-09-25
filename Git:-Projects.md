@@ -17,13 +17,13 @@ One of the most powerful features of Projects is integration with other Github's
 # Structure
 
 ## Projects
-The MIS project defines 3 distinct sub-systems which will be implemented over the course of the project. With these considerations, 4 boards were arranged to keep the development process tidy.
+The CTK-IT project defines 3 distinct sub-systems which will be implemented over the course of the project. With these considerations, 4 boards were arranged to keep the development process tidy.
 
 | Project      | Description                                                                               |
 | -----------: |:-----------------------------------------------------------------------------------------|
-| [MIS App](https://github.com/chalmersteknologkonsulter/MIS/projects/4) | This project concerns with the development of *iOS mobile application*, using Swift. |
-| [MIS Backend](https://github.com/chalmersteknologkonsulter/MIS/projects/3)  | This project is focused on the development of the *backend* system which is mean to contain core logic for the webapp, as well as link both the mobile application and the website’s frontend for administrators. To be developed in Java / Java Spring (?) |
-| [MIS Frontend](https://github.com/chalmersteknologkonsulter/MIS/projects/2) | This project concerns with the development of the web-based *frontend* component to visualise functionalities for administrators. To be developed in Angular. |
+| [App](https://github.com/chalmersteknologkonsulter/MIS/projects/4) | This project concerns with the development of *iOS mobile application*, using Swift. |
+| [Backend](https://github.com/chalmersteknologkonsulter/MIS/projects/3)  | This project is focused on the development of the *backend* system which is mean to contain core logic for the webapp, as well as link both the mobile application and the website’s frontend for administrators. To be developed in Java / Java Spring (?) |
+| [Frontend](https://github.com/chalmersteknologkonsulter/MIS/projects/2) | This project concerns with the development of the web-based *frontend* component to visualise functionalities for administrators. To be developed in Angular. |
 | [MIS Bugfixes](https://github.com/chalmersteknologkonsulter/MIS/projects/1) | The backlog of identified bugs for each sub-system. Uses an automated bug triage structure to assist with managing bugfixes and hotfixes. |
 ***
 ## States
