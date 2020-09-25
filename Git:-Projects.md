@@ -21,10 +21,10 @@ The CTK-IT project defines 3 distinct sub-systems which will be implemented over
 
 | Project      | Description                                                                               |
 | -----------: |:-----------------------------------------------------------------------------------------|
-| [App](https://github.com/chalmersteknologkonsulter/MIS/projects/4) | This project concerns with the development of *iOS mobile application*, using Swift. |
-| [Backend](https://github.com/chalmersteknologkonsulter/MIS/projects/3)  | This project is focused on the development of the *backend* system which is mean to contain core logic for the webapp, as well as link both the mobile application and the website’s frontend for administrators. To be developed in Java / Java Spring (?) |
-| [Frontend](https://github.com/chalmersteknologkonsulter/MIS/projects/2) | This project concerns with the development of the web-based *frontend* component to visualise functionalities for administrators. To be developed in Angular. |
-| [MIS Bugfixes](https://github.com/chalmersteknologkonsulter/MIS/projects/1) | The backlog of identified bugs for each sub-system. Uses an automated bug triage structure to assist with managing bugfixes and hotfixes. |
+| [App](https://github.com/chalmersteknologkonsulter/CTK-template/projects/1) |  |
+| [Backend](https://github.com/chalmersteknologkonsulter/CTK-template/projects/3)  | |
+| [Frontend](https://github.com/chalmersteknologkonsulter/CTK-template/projects/2) | |
+| [MIS Bugfixes](https://github.com/chalmersteknologkonsulter/CTK-template/projects/4) | |
 ***
 ## States
 
@@ -41,7 +41,7 @@ All sub-system related projects are considered to be feature projects and should
 | Done                | Tasks that have been merged into respective branch and are completed. |
 ***
 ### Bugfixing project
-Unlike other boards, this project is used to keep track of all identified bugs in one place, allowing to prioritise issues to solve the urgent ones as soon as possible. The board uses a bug triage template which uses 4 states.
+Unlike other boards, this project is used to keep track of all identified bugs in one place, allowing to prioritize issues to solve the urgent ones as soon as possible. The board uses a bug triage template which uses 4 states.
 
 | State               | Description                                                                              |
 | ------------------: |:-----------------------------------------------------------------------------------------|
