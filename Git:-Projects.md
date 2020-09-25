@@ -24,7 +24,7 @@ The CTK-IT project defines 3 distinct sub-systems which will be implemented over
 | [App](https://github.com/chalmersteknologkonsulter/CTK-template/projects/1) |  |
 | [Backend](https://github.com/chalmersteknologkonsulter/CTK-template/projects/3)  | |
 | [Frontend](https://github.com/chalmersteknologkonsulter/CTK-template/projects/2) | |
-| [MIS Bugfixes](https://github.com/chalmersteknologkonsulter/CTK-template/projects/4) | |
+| [Bugfixes](https://github.com/chalmersteknologkonsulter/CTK-template/projects/4) | |
 ***
 ## States
 
