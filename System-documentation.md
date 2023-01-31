@@ -13,6 +13,8 @@ REST software architectural design is usually being used for the development of 
 All the api in production should be deployed to `api.<organization>.<domain>/<version_number>`. 
 For example, `api.ctk.se/v1` is a sample api standard for creating endpoints for CTK's website.
 
+External api (if you are using them), should also be documented in the API manager as well as in the wiki.
+
 It is necessary to document the API endpoints using api management tools. Some of them are provided below.
 
 1. [Swagger UI](https://swagger.io/tools/swagger-ui/)\* - All projects that is using an API should have Swagger added to their API endpoint. A link to the deployed API having Swagger should be added to the wiki under `API endpoint` inside `System documentation`.
@@ -22,3 +24,17 @@ It is necessary to document the API endpoints using api management tools. Some o
 3. [Insomnia](https://insomnia.rest/) - Good alternative for Postman. Have support for GraphQL as well.
 
 \* - _Important to have this in your project wiki_
+
+---
+
+> EDITABLE SECTION (_you can remove the above section while editing the below section_)
+
+## System design
+
+> Add your system design documentations, diagram, etc. here for the project (_remove this line while editing_)
+
+## API documentation
+
+> Add the links to Swagger (if the backend is deployed) and the Postman collection / Insomnia collection link for downloading it or accessing them. (_remove this line while editing_)
+
+> Document the usage of external API (_remove this line while editing_) 
