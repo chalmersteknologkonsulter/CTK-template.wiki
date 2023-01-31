@@ -1,7 +1,7 @@
 This wiki contains all the necessary instructions for you as a developer to follow during your time at CTK.
 
 ## Content
-[Work method]()  
+[Work method](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/Work-method)  
 [Git workflow]()  
 [Setup development environment]()   
 [System design documentation]()   
