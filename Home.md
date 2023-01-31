@@ -3,7 +3,7 @@ This wiki contains all the necessary instructions for you as a developer to foll
 ## Content
 [Work method](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/Work-method)  
 [Git workflow]()  
-[Setup development environment]()   
+[Setup development environment](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/Setup-Development-environment)   
 [System design documentation]()   
 [CI/CD and Deployment](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/CI-CD-and-Deployment)
 
