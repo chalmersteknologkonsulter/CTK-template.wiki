@@ -13,12 +13,6 @@ Github teams & project & repo
 Git information (branches, gitflow)  
 Code review protect branch  
 
-
-
-# if relevant (apps) publishing
-android
-ios
-
 ## Content
 [Work method](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/Work-method)  
 [Git workflow](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/Git-workflow)  
