@@ -17,7 +17,7 @@ The deployment process involves placing the completed application in the /home/s
 
 ---
 
-> EDITABLE SECTION (Above section can be removed once you start editing the below section)
+# EDITABLE SECTION (Above section can be removed once you start editing the below section)
 
 ## CI/CD pipeline setup
 > Add the documentation for setting up your CI/CD pipeline. Useful while migrating from CTK organisation repository to clients deployment source. (_remove this line while editing_)
