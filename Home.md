@@ -22,9 +22,6 @@ editable template part
 * diagrams  
 * decisions  
 
-# deployment
-cloud providers
-editable template part  
 
 # if relevant (apps) publishing
 android
