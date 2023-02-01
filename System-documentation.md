@@ -34,6 +34,10 @@ It is necessary to document the API endpoints using api management tools. Some o
 
 3. [Insomnia](https://insomnia.rest/) - Good alternative for Postman. Have support for GraphQL as well.
 
+## Other critical decision
+
+Other critical decisions include choosing certain hosting type such as [SaaS](https://www.salesforce.com/in/saas/) or [Iaas](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-iaas/), etc. This is just an example, but decisions can vary depending on the project. Any decisions made by the team regarding the development should be documented so that the developers as well as the management will have clear idea about the decisions.
+
 \* - _Important to have this in your project wiki_
 
 ---
@@ -53,3 +57,7 @@ It is necessary to document the API endpoints using api management tools. Some o
 > Add the links to Swagger (if the backend is deployed) and the Postman collection / Insomnia collection link for downloading it or accessing them. (_remove this line while editing_)
 
 > Document the usage of external API (_remove this line while editing_) 
+
+## Other critical decision
+
+> This section is not mandatory, if there are no critical decisions apart from the system design as well as the stack justification, this can be avoided. (_remove this line while editing_) 
