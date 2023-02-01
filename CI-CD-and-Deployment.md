@@ -15,6 +15,16 @@ A sample pipeline configuration for both frontend and backend can be found in th
 ## Deployment mechanism
 The deployment process involves placing the completed application in the /home/site/wwwroot directory of the web app. This directory is a shared storage space accessible by all instances of the web app. When the deployment process updates this directory, the instances receive a notification to synchronize the new files. In our case, it can either be performed using GitHub pull or by using [FTP](https://github.com/marketplace/actions/ftp-deploy) and WebDeploy. You can checkout other options through [GitHub marketplace actions](https://github.com/marketplace?type=actions) search.
 
+---
 
+> EDITABLE SECTION (Above section can be removed once you start editing the below section)
 
+## CI/CD pipeline setup
+> Add the documentation for setting up your CI/CD pipeline. Useful while migrating from CTK organisation repository to clients deployment source. (_remove this line while editing_)
+
+## Deployment documentation
+> Add the documentation for running the deployment script or any other alternative solution used for deploying your application. (_remove this line while editing_)
+
+## Cloud provider
+> Document which cloud provider is being used and document the workflow for setting up the environment on the cloud. (_remove this line while editing_)
 
