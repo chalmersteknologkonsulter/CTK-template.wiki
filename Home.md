@@ -1,8 +1,9 @@
-# Project Wiki
+<h1 align="center">Project Wiki</h1>
 
-This wiki contains all the necessary instructions for you as a developer to follow during your time at CTK.
+<p align="center">This wiki contains all the necessary instructions for you as a developer to follow while working on a project at CTK.</p>
 
-> How to use this template (edit some parts to fit project).
+> How to use this template?  
+> There are editable sections where you can add the content to fit your project.
 > It is necessary to follow the instructions provided here to have a smooth workflow of your project.
 
 <details open>
