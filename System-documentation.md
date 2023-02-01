@@ -6,6 +6,17 @@ You can use [Diagrams.net](https://app.diagrams.net/) (previously known as [Draw
 
 This is necessary as it will become handy during project handover as well as for future critical system design decisions.
 
+## Stack justification
+
+After system design, it is necessary to confirm the development stack for the project. It can be of any variety, however, a proper justification is required to be presented both during the project kick-off meeting with the BAM as well as while having the initial project meeting with the client. This enables both the client and the developers to be on the same page through out the development process and tackle conflicts during discussion.
+
+Some of the most common stack are:
+1. MEAN (MongoDB, ExpressJS, Angular, NodeJS)
+2. ASP.NET
+3. MERN (MongoDB, ExpressJS, React, NodeJS)
+4. React + Django
+5. React + Spring Boot and more.
+
 ## API documentation
 
 REST software architectural design is usually being used for the development of APIs. If the project requires api endpoints in the backend, it is necessary to create a documentation so that the frontend developers will be able to integrate it for the frontend. It is necessary to follow a generic guideline while developing the api.
@@ -32,6 +43,10 @@ It is necessary to document the API endpoints using api management tools. Some o
 ## System design
 
 > Add your system design documentations, diagram, etc. here for the project (_remove this line while editing_)
+
+## Stack justification
+
+> Fix a working development tech stack for your project and justify the reason for considering the stack (_remove this line while editing_)
 
 ## API documentation
 
