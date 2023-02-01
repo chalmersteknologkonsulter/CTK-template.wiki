@@ -42,7 +42,7 @@ Other critical decisions include choosing certain hosting type such as [SaaS](ht
 
 ---
 
-> EDITABLE SECTION (_you can remove the above section while editing the below section_)
+# EDITABLE SECTION (_you can remove the above section while editing the below section_)
 
 ## System design
 
