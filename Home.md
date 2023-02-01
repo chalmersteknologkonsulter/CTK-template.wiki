@@ -53,17 +53,3 @@ This wiki contains all the necessary instructions for you as a developer to foll
 * [Editable Section](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/CI-CD-and-Deployment#editable-section-above-section-can-be-removed-once-you-start-editing-the-below-section)
 
 </details>
-
- 
-# GIT  
-Github teams & project & repo   
-Git information (branches, gitflow)  
-Code review protect branch  
-
-## Content
-[Work method](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/Work-method)  
-[Git workflow](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/Git-workflow)  
-[Setup development environment](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/Setup-Development-environment)   
-[System documentation](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/System-documentation)   
-[CI/CD and Deployment](https://github.com/chalmersteknologkonsulter/CTK-template/wiki/CI-CD-and-Deployment)
-
