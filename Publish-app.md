@@ -1,1 +1,1 @@
-> Optional if publishing app is relevant
+> Optional if publishing app is relevant. This page can be deleted from the wiki, if there is nothing to be documented.
