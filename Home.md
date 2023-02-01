@@ -13,14 +13,6 @@ Github teams & project & repo
 Git information (branches, gitflow)  
 Code review protect branch  
 
-# Dev env  
-guide for setting up project  
-
-# system docs  
-editable template part  
-* api  
-* diagrams  
-* decisions  
 
 
 # if relevant (apps) publishing
